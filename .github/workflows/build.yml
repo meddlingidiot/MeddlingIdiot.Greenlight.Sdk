@@ -16,9 +16,16 @@
 
 name: Build
 
-# Documentation-only changes do not build: a push or pull request touching nothing but the
-# files below would otherwise cut a new version for a README typo. A change that touches code
-# as well still builds - paths-ignore only skips when every changed file matches.
+# A push to main publishes a package. Two things follow from that:
+#
+#   - Documentation is not a release. The ignore list applies to push as well as
+#     pull_request: SPEC.md and the README are read from GitHub, not from the package, so
+#     a wording change should not mint a new version on nuget.org. (The README is packed
+#     too - it catches up with the next real release.)
+#   - Releases on main run one at a time. GitVersion numbers a build from the tags its
+#     checkout can see; two pushes minutes apart can compute the same version, and the
+#     second then fails at the tag. The concurrency group makes it wait for the first.
+#     cancel-in-progress stays off: a publish that has started must finish.
 on:
   push:
     branches:
@@ -28,14 +35,18 @@ on:
     paths-ignore:
       - 'docs/**'
       - '**.md'
-      - '**/LICENSE'
+      - 'LICENSE'
   pull_request:
     branches:
       - main
     paths-ignore:
       - 'docs/**'
       - '**.md'
-      - '**/LICENSE'
+      - 'LICENSE'
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
 
 # ============================================================================
 # Build Job
