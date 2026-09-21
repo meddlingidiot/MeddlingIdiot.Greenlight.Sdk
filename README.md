@@ -111,12 +111,31 @@ or restrict it to reading, in Greenlight's settings.
 
 Targets `net8.0` and `net10.0`. .NET Framework is not supported.
 
-## A worked example
+## Worked examples
 
 [CarsClient](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.CarsClient) is a
 complete app built on this package: little cars that drive along your taskbar, flow on
 green, crawl and honk on yellow, and pile up at a red light when a pipeline breaks. Strip
 out the drawing and the tray icon and the integration is about twenty lines.
+
+Every one of these is MIT, and every one of them is the same twenty lines behind a different
+idea of what a build indicator should look like:
+
+| | |
+|---|---|
+| [Cars](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.CarsClient) | Cars that pile up at a red light when the build breaks |
+| [Cursor](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.CursorClient) | A halo round your mouse pointer, in the colour of your pipeline |
+| [Logo](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.LogoClient) | Your logo on the desktop, lit from behind through its own alpha channel |
+| [Rubber Ducky](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.DuckClient) | A duck who grows horns when a pipeline breaks, and quacks in a speech balloon |
+| [Lava Light](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.LavaLampClient) | A 70s lava lamp that pulses and changes colour with the build |
+| [Laser Sabre](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.SabreClient) | A familiar-looking sword that pulses with the build |
+| [EdgeLight](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.EdgeLightClient) | A quiet strip of colour at the edge of the screen |
+| [Wallpaper](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.WallpaperClient) | Your wallpaper, in the four build colours |
+| [Nuclear Fallout](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.FalloutClient) | A fallout-shelter panel for the build |
+
+They all live in the [client gallery](https://meddlingidiot.com/greenlight/gallery), which
+takes listings for clients other people have built too — the manifest behind it is
+[greenlight-clients](https://github.com/meddlingidiot/greenlight-clients).
 
 ## Licence
 

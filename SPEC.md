@@ -289,6 +289,35 @@ vibe-coded in an evening.
 Clone it, delete `TrafficCanvas`, `TrafficSimulation` and `DesktopStrip`, and what is left is the
 integration — about twenty lines, plus a tray icon. Then draw whatever you like.
 
+Or start from whichever of these is closest to the thing in your head. They are all MIT, all
+Windows, and all the same twenty lines behind a different idea:
+
+| | |
+|---|---|
+| [Cars](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.CarsClient) | Cars that pile up at a red light when the build breaks |
+| [Cursor](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.CursorClient) | A halo round your mouse pointer, in the colour of your pipeline |
+| [Logo](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.LogoClient) | Your logo on the desktop, lit from behind through its own alpha channel |
+| [Rubber Ducky](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.DuckClient) | A duck who grows horns when a pipeline breaks, and quacks in a speech balloon |
+| [Lava Light](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.LavaLampClient) | A 70s lava lamp that pulses and changes colour with the build |
+| [Laser Sabre](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.SabreClient) | A familiar-looking sword that pulses with the build |
+| [EdgeLight](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.EdgeLightClient) | A quiet strip of colour at the edge of the screen |
+| [Wallpaper](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.WallpaperClient) | Your wallpaper, in the four build colours |
+| [Nuclear Fallout](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.FalloutClient) | A fallout-shelter panel for the build |
+
+The overlay clients are worth reading for one thing that is not in this document: an always-on
+desktop widget wants to be click-through, so it never steals the caret, which means moving it
+has to be a mode you turn on. Cursor, Logo and Rubber Ducky all solve that the same way.
+
+---
+
+## Getting yours listed
+
+Finished one? The [client gallery](https://meddlingidiot.com/greenlight/gallery) takes
+listings, including for clients that speak the protocol directly rather than using the SDK.
+One directory, one `listing.json`, a poster and an optional clip:
+[greenlight-clients](https://github.com/meddlingidiot/greenlight-clients) has the schema, an
+annotated example, and the validator CI runs.
+
 ---
 
 ## Appendix A — the wire protocol
