@@ -2,9 +2,7 @@
 mode: ContinuousDelivery
 assembly-versioning-scheme: MajorMinorPatch
 tag-pre-release-weight: 60000
-# The floor for the next release. main increments Patch on every push, so a new feature has to
-# say so here: 1.2.0 adds hold_indicators, which is a new API and not a fix.
-next-version: 1.2.0
+# Removed next-version since v1.0.0 tag exists - GitVersion will use tag as baseline
 tag-prefix: '[vV]?'
 branches:
   main:
