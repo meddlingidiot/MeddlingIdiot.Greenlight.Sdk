@@ -340,7 +340,11 @@ public sealed class GreenlightClient : IGreenlightStatus, IAsyncDisposable
             _connection = null;
             HostVersion = null;
             SupportedCommands = [];
-            Current = null;
+
+            // Leave Connected here, not after CloseAsync: SetAvailability clears Current and
+            // raises AvailabilityChanged together, so nobody sees a cleared snapshot while
+            // Availability still claims Connected.
+            SetAvailability(_disabledByHost ? GreenlightAvailability.Disabled : GreenlightAvailability.Unavailable);
             FailPending();
         }
 
