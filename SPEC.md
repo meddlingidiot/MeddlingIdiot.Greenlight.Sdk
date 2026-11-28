@@ -6,7 +6,7 @@ without talking to Azure DevOps or GitHub itself, and without holding a token of
 
 Greenlight does the polling, the authentication and the reasoning. You get the verdict.
 
-- **Package:** `MeddlingIdiot.Greenlight.Sdk` (MIT, no dependencies, `net8.0`/`net10.0`)
+- **Package:** `MeddlingIdiot.Greenlight.Sdk` (MIT, no dependencies, `net8.0`/`net10.0`/`net11.0`)
 - **Transport:** a named pipe, per Windows account, on this machine only
 - **Protocol version:** 1
 - **Source of truth:** this file, in [the SDK repo](https://github.com/meddlingidiot/MeddlingIdiot.Greenlight.Sdk)

@@ -109,7 +109,7 @@ appears, and the pipe's ACL admits only the account Greenlight runs as — so th
 ever reach *your* Greenlight on *this* machine. The user can switch the whole thing off,
 or restrict it to reading, in Greenlight's settings.
 
-Targets `net8.0` and `net10.0`. .NET Framework is not supported.
+Targets `net8.0`, `net10.0` and `net11.0`. .NET Framework is not supported.
 
 ## Worked examples
 
